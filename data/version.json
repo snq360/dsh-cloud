@@ -1,6 +1,6 @@
 {
-  "version": "1.2.3",
-  "notes": "修复头像设置：label 直选、预览与落盘校验、安卓选择器改用单一 type",
-  "apk_url": "https://aka.doubaocdn.com/s/btjxVOU4XX",
-  "published_at": 1732780800000
+  "version": "1.2.4",
+  "notes": "检查更新改为常驻结果与下载/复制按钮；剪贴板兜底统一",
+  "apk_url": "https://aka.doubaocdn.com/s/R1FMxBHpuC",
+  "published_at": 1732785600000
 }
