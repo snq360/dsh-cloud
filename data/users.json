@@ -1,0 +1,6 @@
+{
+  "updated_at": 1732752000000,
+  "users": [
+    { "id": "acc_admin", "name": "snq360", "role": "admin", "disabled": false }
+  ]
+}

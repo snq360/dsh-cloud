@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "app": "DSH-JXZ",
+  "time_unit": "毫秒",
+  "tables": {
+    "users": "账号表（只读轮询）",
+    "announcement": "公告",
+    "version": "版本与下载"
+  }
+}
