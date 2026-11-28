@@ -1,6 +1,6 @@
 {
-  "version": "1.2.1",
-  "notes": "修复图片选择无响应、头像上传、账号与云端同步",
-  "apk_url": "https://aka.doubaocdn.com/s/sHgeaxd1Ww",
-  "published_at": 1732752000000
+  "version": "1.2.2",
+  "notes": "账号接入云端只读轮询；检查更新改读 version.json；修复图片选择与头像上传",
+  "apk_url": "",
+  "published_at": 1732780800000
 }

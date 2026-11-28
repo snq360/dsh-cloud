@@ -1,0 +1,7 @@
+{
+  "notice": "把设置里显示的本机码（SNQ-XXXXXX）追加到 accounts 即可注册；把 status 改成 banned 即封禁。改完最多 5 分钟生效。",
+  "updatedAt": "2026-11-28",
+  "accounts": [
+    { "code": "SNQ-ADMIN", "name": "管理员", "role": "admin", "status": "active" }
+  ]
+}
