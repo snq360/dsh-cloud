@@ -1,6 +1,39 @@
 {
-  "version": "1.3.2",
-  "notes": "头像上传改原生 Toast + 原生直接落盘；历史消息（用户与 AI）均可编辑；设置页按钮全量巡检",
-  "apk_url": "https://aka.doubaocdn.com/s/ttCEIqStuU",
-  "published_at": 1732875000000
+  "version": "1.3.3",
+  "versionCode": 31,
+  "channel": "stable",
+  "notes": "v1.3.3 体积与版本统一版：APK 165MB → 68MB（去掉 x86/x86_64 库、离线语音模型动态量化 int8 63MB→19MB）；版本号统一为单一源头（package.json / 增强层脚本 / build.gradle 全部 1.3.3，不再出现 DSX v1.0.0）；检查更新改为云端 version.json 优先 + Releases 兜底，并内置 releases 历史；新增冷启动发现新版本横幅与升级提示。",
+  "apk_url": "https://aka.doubaocdn.com/s/W2mkG9x35q",
+  "published_at": 1764433000000,
+  "min_supported_version": "1.0.0",
+  "releases": [
+    {
+      "version": "1.3.3",
+      "version_code": 31,
+      "notes": "体积压缩 165MB→68MB；版本号与公告文案统一；检查更新溯源加固；新增升级横幅",
+      "apk_url": "https://aka.doubaocdn.com/s/W2mkG9x35q",
+      "published_at": 1764433000000
+    },
+    {
+      "version": "1.3.2",
+      "version_code": 30,
+      "notes": "头像上传原生 Toast 与直写本地存储；消息编辑按钮触屏常显；AI 回答可编辑",
+      "apk_url": "https://aka.doubaocdn.com/s/ttCEIqStuU",
+      "published_at": 1764340000000
+    },
+    {
+      "version": "1.3.1",
+      "version_code": 29,
+      "notes": "头像错误码返回、解码兜底、云端控制台文件选择修复",
+      "apk_url": "https://aka.doubaocdn.com/s/2BoHoRhfDN",
+      "published_at": 1764250000000
+    },
+    {
+      "version": "1.3.0",
+      "version_code": 28,
+      "notes": "云端账号同步、控制台入口与安全加固",
+      "apk_url": "https://aka.doubaocdn.com/s/3jO59775XL",
+      "published_at": 1764150000000
+    }
+  ]
 }
