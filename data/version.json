@@ -1,6 +1,6 @@
 {
-  "version": "1.3.1",
-  "notes": "修复两个头像上传按钮无反应、无完成提示；云端管理中心上传按钮补上文件选择回调；设置页全部按钮巡检无遮挡",
-  "apk_url": "https://aka.doubaocdn.com/s/2BoHoRhfDN",
-  "published_at": 1732873600000
+  "version": "1.3.2",
+  "notes": "头像上传改原生 Toast + 原生直接落盘；历史消息（用户与 AI）均可编辑；设置页按钮全量巡检",
+  "apk_url": "https://aka.doubaocdn.com/s/ttCEIqStuU",
+  "published_at": 1732875000000
 }
