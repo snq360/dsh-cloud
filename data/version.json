@@ -1,6 +1,6 @@
 {
-  "version": "1.2.5",
-  "notes": "头像设置改走安卓原生相册桥，不再依赖 WebView file chooser",
-  "apk_url": "https://aka.doubaocdn.com/s/ZRqVygHatT",
-  "published_at": 1732785600000
+  "version": "1.3.0",
+  "notes": "设置内新增云端管理中心（17 模块），壳内同源 WebView 承载，接口全部真实可用",
+  "apk_url": "https://aka.doubaocdn.com/s/3jO59775XL",
+  "published_at": 1732867200000
 }
