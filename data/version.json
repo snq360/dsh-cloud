@@ -1,14 +1,15 @@
 {
-  "version": "1.3.11",
-  "versionCode": 39,
+  "version": "1.3.12",
+  "versionCode": 40,
   "channel": "stable",
-  "notes": "v1.3.11 改动：①在线与活跃统计（设置-统计）—— 当前在线人数（最近 15 分钟有活动的账号数）、近一月每小时在线曲线（可放大/缩小/拖动/点选查看单点明细）、每日在线人数与活跃小时数、单日峰值与近一月合计；统计只记录本机真实活动（启动、回到前台、发送消息），数字为去重账号数，并明确标注范围、不伪造全网数据。②修复 DeepSeek 导入不生效：新增“导入 DeepSeek / 通用聊天记录”，支持 DeepSeek 官方导出 JSON、conversations/chats 数组、含 JSON 的 ZIP，角色与文本块自动归一后合并进当前账号；成功提示导入对话数，失败分别提示“格式无法识别 / 无可用对话 / 导入失败”。③设置项反馈：主题、语言、密度、强调色、动画、动画强度、头像、位置、思考折叠、上下文压缩、情绪风格、朗读音色、自动检查更新、公告弹窗、自定义更新源等点击后统一弹出“设置已保存”，不再静默生效。④设置导航收成七个分组（外观/聊天/连接/账号/统计/更新/安全）并压缩窄屏排布，全部可见可点。",
-  "notice": "v1.3.11 已发布：新增在线与活跃统计（当前在线、近一月每小时曲线可缩放查看明细、每日在线人数）；修复 DeepSeek 聊天记录导入不生效并给出成功/失败提示；设置项点击后统一有“设置已保存”反馈。",
-  "noticeId": "v1311-stats-import",
-  "apk_url": "https://aka.doubaocdn.com/s/qCc6gTK9Lz",
-  "published_at": 1796010000000,
+  "notes": "v1.3.12 核心：完整支持 DeepSeek 官方导出 ZIP 导入。按官方目录规则解析 chat_session_index.json + chat_sessions/<uuid>.json + <uuid>_files 图片：REQUEST/RESPONSE/THINK/TEMPLATE_RESPONSE/FILE 片段逐条还原，思考耗时、过滤拦截、图片附件、消息分支都保留；[[DEEKSEEP_LOCAL_TOOLS_V1]] 等本地工具控制块与角色扮演系统设定原样保留；只回填被引用的图片，未引用条目跳过；父链不合法时自动退化为顺序链仍能导入。入口两处：设置-安全-导入 DeepSeek / 通用聊天记录（含成功数量提示），以及原有导入历史对话选择官方 ZIP 也能直接识别。",
+  "notice": "v1.3.12 已发布：DeepSeek 官方导出 ZIP 现在可以完整导入——会话、思考过程、图片附件、分支与过滤回复都会正确还原，导入完成会提示会话数与图片数。",
+  "noticeId": "v1312-deepseek-zip",
+  "apk_url": "https://aka.doubaocdn.com/s/HsGC2dz8E4",
+  "published_at": 1796015400000,
   "min_supported_version": "1.0.0",
   "releases": [
+    {"version": "1.3.12", "version_code": 40, "notes": "完整解析 DeepSeek 官方导出 ZIP：会话索引、片段拼接、思考块、图片附件、过滤回复、消息分支；导入有成功数量提示", "apk_url": "https://aka.doubaocdn.com/s/HsGC2dz8E4", "published_at": 1796015400000},
     {"version": "1.3.11", "version_code": 39, "notes": "在线与活跃统计（当前在线/近一月小时曲线可缩放/每日在线）；修复 DeepSeek 聊天记录导入并有成功失败提示；设置项统一保存提示；设置导航七组压缩", "apk_url": "https://aka.doubaocdn.com/s/qCc6gTK9Lz", "published_at": 1796010000000},
     {"version": "1.3.10", "version_code": 38, "notes": "账号码登录、分账号数据隔离、分账号备份恢复、账号档案备份、全量备份一键恢复；更新检查多源取最高版本", "apk_url": "https://aka.doubaocdn.com/s/AgSH76SmyI", "published_at": 1796009542046},
     {"version": "1.3.9", "version_code": 37, "notes": "账号码登录与换绑、按账号隔离数据目录、分账号备份/恢复、账号档案备份、全量备份一键恢复、账号面板重做", "apk_url": "https://aka.doubaocdn.com/s/jyrfn1zKm9", "published_at": 1796009004174},
@@ -16,7 +17,6 @@
     {"version": "1.3.7", "version_code": 35, "notes": "快捷提示改为按对话上下文生成：三条带标题的候选指令，选一条直接发送；支持换一批与失败兜底；生成中卡片禁用", "apk_url": "https://aka.doubaocdn.com/s/OWfX2ver6z", "published_at": 1796006518680},
     {"version": "1.3.6", "version_code": 34, "notes": "快捷提示改为弹出选择面板：三条可选提示词，选一条才填入输入框；关闭 / 遮罩 / Esc 不改草稿；两个按钮补齐图标", "apk_url": "https://aka.doubaocdn.com/s/V3AGhpWwIq", "published_at": 1796005350626},
     {"version": "1.3.5", "version_code": 33, "notes": "修复输入栏两个快捷提示按钮窄屏无图标、只剩空白胶囊：补回复 / 书本图标与提示；填入草稿行为不变", "apk_url": "https://aka.doubaocdn.com/s/eOVLMYXjUO", "published_at": 1796002531889},
-    {"version": "1.3.4", "version_code": 32, "notes": "上传桥接改为原生直读（两个上传按钮修复）；新增本会话设定（世界观 / 角色卡 / 专用提示词）；默认预设提示词重写", "apk_url": "https://aka.doubaocdn.com/s/tDbHvTgV4x", "published_at": 1795966244000},
-    {"version": "1.3.3", "version_code": 31, "notes": "体积压缩 165MB→68MB；版本号与公告文案统一；检查更新溯源加固并展示更新说明；新增升级横幅", "apk_url": "https://aka.doubaocdn.com/s/nHBdC4yS5V", "published_at": 1795962200000}
+    {"version": "1.3.4", "version_code": 32, "notes": "上传桥接改为原生直读（两个上传按钮修复）；新增本会话设定（世界观 / 角色卡 / 专用提示词）；默认预设提示词重写", "apk_url": "https://aka.doubaocdn.com/s/tDbHvTgV4x", "published_at": 1795966244000}
   ]
 }
