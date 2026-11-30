@@ -1,5 +1,5 @@
 {
-  "notice": "v1.3.10 已发布：账号码登录、分账号数据隔离、分账号备份与全量恢复。设备码可写进本文件 accounts 数组做登记；被删号的码写 status: banned 即封禁。",
+  "notice": "v1.3.11 已发布：新增在线与活跃统计（设置-统计），并修复 DeepSeek 聊天记录导入、补齐设置项反馈。设备码可写进本文件 accounts 数组做登记；被删号的码写 status: banned 即封禁。",
   "updatedAt": "2026-11-30",
   "accounts": [
     {"code": "SNQ-ADMIN", "name": "管理员", "role": "admin", "status": "active"}
