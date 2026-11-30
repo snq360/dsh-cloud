@@ -1,12 +1,19 @@
 {
-  "version": "1.3.5",
-  "versionCode": 33,
+  "version": "1.3.6",
+  "versionCode": 34,
   "channel": "stable",
-  "notes": "v1.3.5 修复输入栏「帮我回一句」「让剧情继续」两个快捷提示按钮在窄屏下只剩空白胶囊、不显示图标的问题：补回复箭头与书本图标并加提示；点击仍按原行为把预设提示词填入草稿框，确认后再发送。",
-  "apk_url": "https://aka.doubaocdn.com/s/eOVLMYXjUO",
-  "published_at": 1796002531889,
+  "notes": "v1.3.6 改动：点「帮我回一句」「让剧情继续」不再直接把提示词灌进输入框，改为先弹出选择面板，列出三条可选提示词（回复：自然一句 / 简短随性 / 带动作描写；剧情：标准推进 / 细写日常 / 制造波折），选一条才填入并自动关面板，点遮罩、X 或 Esc 只关面板不动草稿。同时补全两个按钮的图标与提示。",
+  "apk_url": "https://aka.doubaocdn.com/s/V3AGhpWwIq",
+  "published_at": 1796005350626,
   "min_supported_version": "1.0.0",
   "releases": [
+    {
+      "version": "1.3.6",
+      "version_code": 34,
+      "notes": "快捷提示改为弹出选择面板：三条可选提示词，选一条才填入输入框；关闭 / 遮罩 / Esc 不改草稿；两个按钮补齐图标",
+      "apk_url": "https://aka.doubaocdn.com/s/V3AGhpWwIq",
+      "published_at": 1796005350626
+    },
     {
       "version": "1.3.5",
       "version_code": 33,
