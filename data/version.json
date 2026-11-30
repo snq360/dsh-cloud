@@ -2,14 +2,14 @@
   "version": "1.3.15",
   "version_code": 43,
   "channel": "stable",
-  "notes": "修复导入后对话被折叠成 1/339 只显示一条：兜底路径消息父子链与选中链补全，所有消息按顺序完整展示；保留上一版导入提速与失败原因显示。",
-  "notice": "v1.3.15 已发布：修复导入后对话折叠，重新导入即可完整查看全部消息。",
-  "noticeId": "v1315-collapse-fix",
-  "apk_url": "https://aka.doubaocdn.com/s/HbiTpCI5rH",
-  "published_at": 1796050800000,
+  "notes": "修复导入后对话被折叠成 1/339 只显示一条：导入即校验修复父子链与选中链，打开会话时再校验一次，启动后后台遍历全部历史会话自动修复落盘；旧的已折叠会话无需删除、无需重新导入即恢复完整线性链。保留上一版导入提速与失败原因显示。",
+  "notice": "v1.3.15 已发布：导入与历史会话父子链自动修复，覆盖安装后旧折叠对话自动恢复完整展示。",
+  "noticeId": "v1315-auto-repair",
+  "apk_url": "https://aka.doubaocdn.com/s/azdVMiNmbx",
+  "published_at": 1796018026000,
   "min_supported_version": "1.0.0",
   "releases": [
-    {"version": "1.3.15", "version_code": 43, "notes": "修复导入后对话折叠，父链/选中链完整"},
+    {"version": "1.3.15", "version_code": 43, "notes": "导入/打开/后台三层自动修复父子链，旧折叠会话自动重建"},
     {"version": "1.3.14", "version_code": 42, "notes": "导入失败根因修复与提速"},
     {"version": "1.3.13", "version_code": 41, "notes": "应用锁冷启动必锁与后台自动锁"}
   ]
