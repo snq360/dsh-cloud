@@ -1,60 +1,20 @@
 {
-  "version": "1.3.7",
-  "versionCode": 35,
+  "version": "1.3.8",
+  "versionCode": 36,
   "channel": "stable",
-  "notes": "v1.3.7 改动：点「帮我回一句」「让剧情继续」时，先发一次独立请求，按当前对话最近 8 条上下文生成三条带标题的候选指令（标题与正文由模型给出），列在面板里；选一条即作为普通提问直接发出，对话模型不知道有这个生成器；底部可「换一批」重新生成；生成失败时提示并回落内置三条；回复生成中卡片禁用。注意：每开一次面板会多一次轻量 API 调用。",
-  "apk_url": "https://aka.doubaocdn.com/s/OWfX2ver6z",
-  "published_at": 1796006518680,
+  "notes": "v1.3.8 改动：①修复App内更新 —— 打开App与回到前台即静默检查，发现新版弹全屏更新公告（当前版本→新版、更新说明、「跳过此版本/稍后/立即更新」），立即更新走原生下载并自动拉起系统安装器，带进度条，失败可复制链接；②修复公告不弹 —— 云端公告与版本公告统一入队弹窗，读过不再打扰；③设置页重排为「外观/聊天/连接/账号/更新/安全」六组，新增自动检查更新、公告弹窗、自定义更新源与云端仓库配置；④检查更新有明确结果：已是最新 / 发现新版本（可立即更新）/ 检查失败并逐源列出原因，全程 15 秒预算不会无限转圈。",
+  "notice": "v1.3.8 已发布：修复App内无法更新（现在打开即自动检查、发现新版弹公告、可一键下载并安装）、修复各种公告不弹出，并把设置重排为六组。可在「设置 → 更新」点「检查更新」立即体验。",
+  "noticeId": "v138-update-fix",
+  "apk_url": "https://aka.doubaocdn.com/s/DWGz5UT2T5",
+  "published_at": 1796007900000,
   "min_supported_version": "1.0.0",
   "releases": [
     {
-      "version": "1.3.7",
-      "version_code": 35,
-      "notes": "快捷提示改为按对话上下文生成：三条带标题的候选指令，选一条直接发送；支持换一批与失败兜底；生成中卡片禁用",
-      "apk_url": "https://aka.doubaocdn.com/s/OWfX2ver6z",
-      "published_at": 1796006518680
-    },
-    {
-      "version": "1.3.6",
-      "version_code": 34,
-      "notes": "快捷提示改为弹出选择面板：三条可选提示词，选一条才填入输入框；关闭 / 遮罩 / Esc 不改草稿；两个按钮补齐图标",
-      "apk_url": "https://aka.doubaocdn.com/s/V3AGhpWwIq",
-      "published_at": 1796005350626
-    },
-    {
-      "version": "1.3.5",
-      "version_code": 33,
-      "notes": "修复输入栏两个快捷提示按钮窄屏无图标、只剩空白胶囊：补回复 / 书本图标与提示；填入草稿行为不变",
-      "apk_url": "https://aka.doubaocdn.com/s/eOVLMYXjUO",
-      "published_at": 1796002531889
-    },
-    {
-      "version": "1.3.4",
-      "version_code": 32,
-      "notes": "上传桥接改为原生直读（两个上传按钮修复）；新增本会话设定（世界观 / 角色卡 / 专用提示词）；默认预设提示词重写",
-      "apk_url": "https://aka.doubaocdn.com/s/tDbHvTgV4x",
-      "published_at": 1795966244000
-    },
-    {
-      "version": "1.3.3",
-      "version_code": 31,
-      "notes": "体积压缩 165MB→68MB；版本号与公告文案统一；检查更新溯源加固并展示更新说明；新增升级横幅",
-      "apk_url": "https://aka.doubaocdn.com/s/nHBdC4yS5V",
-      "published_at": 1795962200000
-    },
-    {
-      "version": "1.3.2",
-      "version_code": 30,
-      "notes": "头像上传原生 Toast 与直写本地存储；消息编辑按钮触屏常显；AI 回答可编辑",
-      "apk_url": "https://aka.doubaocdn.com/s/ttCEIqStuU",
-      "published_at": 1795840000000
-    },
-    {
-      "version": "1.3.1",
-      "version_code": 29,
-      "notes": "头像错误码返回、解码兜底、云端控制台文件选择修复",
-      "apk_url": "https://aka.doubaocdn.com/s/2BoHoRhfDN",
-      "published_at": 1795750000000
+      "version": "1.3.8",
+      "version_code": 36,
+      "notes": "修复App内自动检查更新与更新公告、公告弹窗；立即更新走原生下载+安装器；设置重排六组并按组归纳；检查更新逐源反馈失败原因",
+      "apk_url": "https://aka.doubaocdn.com/s/DWGz5UT2T5",
+      "published_at": 1796007900000
     }
   ]
 }
